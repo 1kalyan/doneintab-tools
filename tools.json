@@ -1,0 +1,1083 @@
+{
+  "catalogVersion": "1.0.0",
+  "lastVerified": "2026-12-06",
+  "site": "https://doneintab.com",
+  "totalTools": 67,
+  "categories": [
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "url": "https://doneintab.com/pdf-tools",
+      "count": 23
+    },
+    {
+      "id": "image",
+      "name": "Image",
+      "url": "https://doneintab.com/image-tools",
+      "count": 13
+    },
+    {
+      "id": "developer",
+      "name": "Developer",
+      "url": "https://doneintab.com/developer-tools",
+      "count": 9
+    },
+    {
+      "id": "data",
+      "name": "Data & Spreadsheet",
+      "url": "https://doneintab.com/data-tools",
+      "count": 9
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "url": "https://doneintab.com/finance-tools",
+      "count": 6
+    },
+    {
+      "id": "health",
+      "name": "Health & Fitness",
+      "url": "https://doneintab.com/health-tools",
+      "count": 3
+    },
+    {
+      "id": "text",
+      "name": "Text",
+      "url": "https://doneintab.com/text-tools",
+      "count": 4
+    }
+  ],
+  "tools": [
+    {
+      "id": "merge-pdf",
+      "name": "Merge PDF",
+      "category": "PDF",
+      "description": "Combine multiple PDF documents into a single unified file. Drag, reorder, and merge entirely within your browser.",
+      "url": "https://doneintab.com/pdf-tools/merge-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Interactive form fields and cryptographic digital signatures are not guaranteed to transfer across merged page streams.",
+        "Processing speed and maximum file size depend on available browser memory."
+      ]
+    },
+    {
+      "id": "split-pdf",
+      "name": "Split PDF",
+      "category": "PDF",
+      "description": "Split a PDF file by custom page ranges or extract individual pages into separate PDF files completely client-side.",
+      "url": "https://doneintab.com/pdf-tools/split-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF", "ZIP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Processing speed and maximum file size depend on available browser memory."
+      ]
+    },
+    {
+      "id": "extract-pdf-pages",
+      "name": "Extract PDF Pages",
+      "category": "PDF",
+      "description": "Select individual pages to create a brand new PDF document.",
+      "url": "https://doneintab.com/pdf-tools/extract-pdf-pages",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF", "ZIP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Processing speed and maximum file size depend on available browser memory."
+      ]
+    },
+    {
+      "id": "remove-pdf-pages",
+      "name": "Remove PDF Pages",
+      "category": "PDF",
+      "description": "Remove specific pages from a PDF document and save the result.",
+      "url": "https://doneintab.com/pdf-tools/remove-pdf-pages",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Processing speed and maximum file size depend on available browser memory."
+      ]
+    },
+    {
+      "id": "reorder-pdf-pages",
+      "name": "Reorder PDF Pages",
+      "category": "PDF",
+      "description": "Visually reorder page sequences in any PDF document.",
+      "url": "https://doneintab.com/pdf-tools/reorder-pdf-pages",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Processing speed and maximum file size depend on available browser memory."
+      ]
+    },
+    {
+      "id": "rotate-pdf",
+      "name": "Rotate PDF",
+      "category": "PDF",
+      "description": "Rotate individual or all pages in a PDF document to correct orientation.",
+      "url": "https://doneintab.com/pdf-tools/rotate-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Rotates pages in 90-degree increments (90, 180, or 270 degrees)."
+      ]
+    },
+    {
+      "id": "add-page-numbers",
+      "name": "Add Page Numbers",
+      "category": "PDF",
+      "description": "Add headers or footers with automated page numbers to your PDF.",
+      "url": "https://doneintab.com/pdf-tools/add-page-numbers",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "jpg-to-pdf",
+      "name": "JPG to PDF",
+      "category": "PDF",
+      "description": "Transform multiple JPEG images into a PDF document with custom page sizes, orientations, and margins.",
+      "url": "https://doneintab.com/pdf-tools/jpg-to-pdf",
+      "inputFormats": ["JPEG", "PNG"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Total image count and file size are bounded by available browser memory."
+      ]
+    },
+    {
+      "id": "png-to-pdf",
+      "name": "PNG to PDF",
+      "category": "PDF",
+      "description": "Convert PNG images into clean PDF documents with transparency preservation, custom margins, and standard page sizes.",
+      "url": "https://doneintab.com/pdf-tools/png-to-pdf",
+      "inputFormats": ["PNG"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Total image count and file size are bounded by available browser memory."
+      ]
+    },
+    {
+      "id": "pdf-to-jpg",
+      "name": "PDF to JPG",
+      "category": "PDF",
+      "description": "Convert pages of a PDF file into high-quality JPEG images. Download individually or as a single ZIP archive.",
+      "url": "https://doneintab.com/pdf-tools/pdf-to-jpg",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["JPEG", "ZIP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Canvas rendering is capped at 8,192 px per dimension and 16,777,216 total pixels per page."
+      ]
+    },
+    {
+      "id": "pdf-to-png",
+      "name": "PDF to PNG",
+      "category": "PDF",
+      "description": "Export PDF pages as crisp, lossless PNG images.",
+      "url": "https://doneintab.com/pdf-tools/pdf-to-png",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PNG", "ZIP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption.",
+        "Canvas rendering is capped at 8,192 px per dimension and 16,777,216 total pixels per page."
+      ]
+    },
+    {
+      "id": "pdf-to-text",
+      "name": "PDF to Text",
+      "category": "PDF",
+      "description": "Extract text layers directly from PDF pages without formatting.",
+      "url": "https://doneintab.com/pdf-tools/pdf-to-text",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Extracts embedded PDF text layers only; scanned image-only PDFs are not processed with OCR.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "watermark-pdf",
+      "name": "Watermark PDF",
+      "category": "PDF",
+      "description": "Apply custom text or logo watermarks to PDF pages with full control over opacity, rotation, size, and position.",
+      "url": "https://doneintab.com/pdf-tools/watermark-pdf",
+      "inputFormats": ["PDF", "PNG", "JPEG"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "sign-pdf",
+      "name": "Sign PDF",
+      "category": "PDF",
+      "description": "Draw, type, or upload a visual signature and position it on any page of your PDF document.",
+      "url": "https://doneintab.com/pdf-tools/sign-pdf",
+      "inputFormats": ["PDF", "PNG", "JPEG"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Places a visual signature mark only; does not apply cryptographic digital certificates.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "crop-pdf",
+      "name": "Crop PDF",
+      "category": "PDF",
+      "description": "Adjust page crop boxes to remove unwanted margins.",
+      "url": "https://doneintab.com/pdf-tools/crop-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Adjusts PDF CropBox viewports; content outside the crop viewport may remain in the underlying PDF content stream.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "add-text-to-pdf",
+      "name": "Add Text to PDF",
+      "category": "PDF",
+      "description": "Place custom text overlays with configurable font sizes, colors, and alignments onto any PDF page with page rotation support.",
+      "url": "https://doneintab.com/pdf-tools/add-text-to-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "add-image-to-pdf",
+      "name": "Add Image to PDF",
+      "category": "PDF",
+      "description": "Embed PNG and JPEG images into chosen locations on PDF pages with transparency, scaling, and opacity controls.",
+      "url": "https://doneintab.com/pdf-tools/add-image-to-pdf",
+      "inputFormats": ["PDF", "PNG", "JPEG"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "grayscale-pdf",
+      "name": "Grayscale PDF",
+      "category": "PDF",
+      "description": "Convert color elements to monochrome to optimize ink usage.",
+      "url": "https://doneintab.com/pdf-tools/grayscale-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Limited to 50 pages per run.",
+        "Rasterizes pages to monochrome bitmaps using ITU-R BT.601 luminance conversion, which flattens searchable text layers and interactive links or form fields.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "compress-pdf",
+      "name": "Compress PDF",
+      "category": "PDF",
+      "description": "Optimize streams and strip redundant objects to shrink file size.",
+      "url": "https://doneintab.com/pdf-tools/compress-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Performs lossless WebAssembly QPDF object stream compaction without image downsampling; already-optimized or image-heavy PDFs may see minimal size reduction.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "pdf-metadata-viewer",
+      "name": "PDF Metadata Viewer",
+      "category": "PDF",
+      "description": "View hidden metadata, creation dates, and editing software tags.",
+      "url": "https://doneintab.com/pdf-tools/pdf-metadata-viewer",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["JSON", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Inspects standard PDF Info Dictionary and XMP metadata packets; not a forensic recovery tool.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "pdf-metadata-remover",
+      "name": "PDF Metadata Remover",
+      "category": "PDF",
+      "description": "Sanitize PDF files by permanently removing hidden metadata tags.",
+      "url": "https://doneintab.com/pdf-tools/pdf-metadata-remover",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Clears standard Info Dictionary and XMP metadata packets; does not redact visible page content or metadata inside embedded images.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "flatten-pdf",
+      "name": "Flatten PDF",
+      "category": "PDF",
+      "description": "Convert fillable forms and annotations into static page content.",
+      "url": "https://doneintab.com/pdf-tools/flatten-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Flattening is permanent and irreversible.",
+        "Supports standard AcroForm fields only; dynamic XFA forms are not supported.",
+        "Password-protected or encrypted PDFs require prior decryption."
+      ]
+    },
+    {
+      "id": "protect-pdf",
+      "name": "Protect PDF",
+      "category": "PDF",
+      "description": "Add password protection and encryption to sensitive documents.",
+      "url": "https://doneintab.com/pdf-tools/protect-pdf",
+      "inputFormats": ["PDF"],
+      "outputFormats": ["PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Applies ISO 32000 256-bit AES encryption locally via WebAssembly QPDF; password recovery is not possible if the password is lost."
+      ]
+    },
+    {
+      "id": "image-compressor",
+      "name": "Image Compressor",
+      "category": "Image",
+      "description": "Compress JPEG, PNG, and WebP images client-side via Canvas API.",
+      "url": "https://doneintab.com/image-tools/image-compressor",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Canvas limit of 8,192 px per dimension and 16,777,216 total pixels.",
+        "Re-encoding via HTML5 Canvas strips embedded image metadata."
+      ]
+    },
+    {
+      "id": "image-resizer",
+      "name": "Image Resizer",
+      "category": "Image",
+      "description": "Scale images to exact dimensions or percentage scales.",
+      "url": "https://doneintab.com/image-tools/image-resizer",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Canvas limit of 8,192 px per dimension and 16,777,216 total pixels."
+      ]
+    },
+    {
+      "id": "image-converter",
+      "name": "Image Converter",
+      "category": "Image",
+      "description": "Transform image formats client-side with transparency preservation.",
+      "url": "https://doneintab.com/image-tools/image-converter",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Alpha transparency is flattened onto a selected background color when converting to JPEG."
+      ]
+    },
+    {
+      "id": "crop-image",
+      "name": "Crop Image",
+      "category": "Image",
+      "description": "Interactive cropping tool with 1:1, 16:9, and freeform ratios.",
+      "url": "https://doneintab.com/image-tools/crop-image",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Maximum dimensions depend on browser HTML5 Canvas limits and device memory."
+      ]
+    },
+    {
+      "id": "rotate-image",
+      "name": "Rotate Image",
+      "category": "Image",
+      "description": "Transform image orientation client-side with pixel matrix preservation.",
+      "url": "https://doneintab.com/image-tools/rotate-image",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Maximum dimensions depend on browser HTML5 Canvas limits and device memory."
+      ]
+    },
+    {
+      "id": "exif-viewer",
+      "name": "EXIF Viewer",
+      "category": "Image",
+      "description": "Read metadata tags embedded in photographic images.",
+      "url": "https://doneintab.com/image-tools/exif-viewer",
+      "inputFormats": ["JPEG", "PNG", "WebP", "TIFF"],
+      "outputFormats": ["Interactive report"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Reads standard embedded EXIF and TIFF metadata tags only; files previously stripped by messaging or social platforms may contain no metadata."
+      ]
+    },
+    {
+      "id": "exif-remover",
+      "name": "EXIF Remover",
+      "category": "Image",
+      "description": "Remove sensitive geolocation and camera details before sharing.",
+      "url": "https://doneintab.com/image-tools/exif-remover",
+      "inputFormats": ["JPEG", "PNG", "WebP", "TIFF"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Re-encodes images through HTML5 Canvas to JPEG, PNG, or WebP to strip EXIF, TIFF, and GPS markers (TIFF inputs are exported to a web format)."
+      ]
+    },
+    {
+      "id": "c2pa-remover",
+      "name": "C2PA & Image Metadata Cleaner",
+      "category": "Image",
+      "description": "Detect and remove embedded C2PA Content Credentials manifests from JPEG, PNG, and WebP images with lossless pixel preservation.",
+      "url": "https://doneintab.com/image-tools/c2pa-remover",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "WebP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Removes embedded C2PA Content Credentials manifests and metadata chunks; does not remove visible watermarks or pixel-level steganographic watermarks."
+      ]
+    },
+    {
+      "id": "social-media-image-maker",
+      "name": "Social Media Image Kit Maker",
+      "category": "Image",
+      "description": "Resize and fit photos or logos for social media banners, posts, and profile avatars with clean background extension and zero cropping.",
+      "url": "https://doneintab.com/image-tools/social-media-image-maker",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["JPEG", "PNG", "SVG", "ZIP"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Platform dimension presets reflect published platform recommendations and may change if platforms update layout requirements."
+      ]
+    },
+    {
+      "id": "svg-optimizer",
+      "name": "SVG Optimizer",
+      "category": "Image",
+      "description": "Minify vector graphics, strip redundant XML metadata, and optimize paths with safe in-browser sanitization.",
+      "url": "https://doneintab.com/image-tools/svg-optimizer",
+      "inputFormats": ["SVG"],
+      "outputFormats": ["SVG"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Sanitizes active script and event-handler attributes in-browser; script-driven SVGs will lose interactive behavior."
+      ]
+    },
+    {
+      "id": "image-grid-maker",
+      "name": "Image Grid / Photo Sheet Maker",
+      "category": "Image",
+      "description": "Combine multiple photos into printable A4/Letter sheets or custom grids with precise dimensions and cut guides.",
+      "url": "https://doneintab.com/image-tools/image-grid-maker",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["PNG", "PDF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Number of images and sheet resolution are bounded by browser canvas limits and available device memory."
+      ]
+    },
+    {
+      "id": "image-color-picker",
+      "name": "Image Color Picker",
+      "category": "Image",
+      "description": "Sample pixel colors, inspect live loupe magnifier, and copy HEX, RGB, and HSL values client-side.",
+      "url": "https://doneintab.com/image-tools/image-color-picker",
+      "inputFormats": ["JPEG", "PNG", "WebP"],
+      "outputFormats": ["HEX", "RGB", "HSL"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Samples sRGB pixel values rendered by the browser canvas."
+      ]
+    },
+    {
+      "id": "svg-to-png",
+      "name": "SVG to PNG Converter",
+      "category": "Image",
+      "description": "Convert SVG vector graphics to crisp PNG images with security-hardened active content sanitization, custom dimensions, and retina scale multipliers.",
+      "url": "https://doneintab.com/image-tools/svg-to-png",
+      "inputFormats": ["SVG"],
+      "outputFormats": ["PNG"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Sanitizes active content before rasterization; maximum 8,192 px per dimension and 16,777,216 total pixels.",
+        "External linked fonts or remote image references inside SVG files may not render."
+      ]
+    },
+    {
+      "id": "json-formatter",
+      "name": "JSON Formatter",
+      "category": "Developer",
+      "description": "Format minified JSON with customizable indentation, inspect syntax, and locate errors in your browser.",
+      "url": "https://doneintab.com/developer-tools/json-formatter",
+      "inputFormats": ["JSON"],
+      "outputFormats": ["JSON"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Follows standard JSON syntax (RFC 8259); JSON5 features such as comments or trailing commas are rejected as invalid JSON."
+      ]
+    },
+    {
+      "id": "base64-codec",
+      "name": "Base64 Encoder / Decoder",
+      "category": "Developer",
+      "description": "Safely encode and decode UTF-8 text and binary files locally in memory.",
+      "url": "https://doneintab.com/developer-tools/base64",
+      "inputFormats": ["Text", "Binary file"],
+      "outputFormats": ["Base64", "Text", "Binary file"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "File encoding and decoding is capped at 20 MB per file in browser memory."
+      ]
+    },
+    {
+      "id": "hash-generator",
+      "name": "Hash Generator",
+      "category": "Developer",
+      "description": "Compute cryptographic hashes for text and files directly in your browser using the native Web Crypto API.",
+      "url": "https://doneintab.com/developer-tools/hash-generator",
+      "inputFormats": ["Text", "Binary file"],
+      "outputFormats": ["SHA-256", "SHA-384", "SHA-512", "SHA-1", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Supports Web Crypto API algorithms (SHA-256, SHA-384, SHA-512, SHA-1); MD5 is not included and SHA-1 is legacy/deprecated for security use."
+      ]
+    },
+    {
+      "id": "url-codec",
+      "name": "URL Encoder / Decoder",
+      "category": "Developer",
+      "description": "Convert special characters into percent-encoded strings with Component and Whole-URL modes.",
+      "url": "https://doneintab.com/developer-tools/url-encoder",
+      "inputFormats": ["Text", "URL"],
+      "outputFormats": ["Text", "URL", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Malformed percent-encoded sequences (e.g., incomplete %XX bytes) trigger a decoding error."
+      ]
+    },
+    {
+      "id": "html-entity-encoder",
+      "name": "HTML Entity Encoder & Decoder",
+      "category": "Developer",
+      "description": "Convert special characters into HTML entities (&amp;, &lt;, &gt;) and decode named or numeric references back to text.",
+      "url": "https://doneintab.com/developer-tools/html-entity-encoder",
+      "inputFormats": ["Text", "HTML"],
+      "outputFormats": ["Text", "HTML", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Designed for text-safe entity encoding and decoding rather than full HTML DOM sanitization."
+      ]
+    },
+    {
+      "id": "uuid-generator",
+      "name": "UUID / GUID Generator",
+      "category": "Developer",
+      "description": "Batch generate random RFC 9562 Version 4 UUIDs and validate existing identifiers in your browser.",
+      "url": "https://doneintab.com/developer-tools/uuid-generator",
+      "inputFormats": ["None", "UUID"],
+      "outputFormats": ["UUID", "TXT", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Generates RFC 9562 Version 4 random UUIDs via crypto.randomUUID; time-ordered UUID versions (such as v1 or v7) are not generated."
+      ]
+    },
+    {
+      "id": "regex-tester",
+      "name": "RegEx Tester",
+      "category": "Developer",
+      "description": "Real-time regex evaluation with live match highlighting, capture groups, and ReDoS worker protection.",
+      "url": "https://doneintab.com/developer-tools/regex-tester",
+      "inputFormats": ["Text", "RegEx"],
+      "outputFormats": ["Interactive matches"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Evaluates JavaScript RegExp syntax inside an isolated Web Worker with a 2,000 ms timeout.",
+        "Capped at 100,000 input characters, 1,000-character patterns, and 200 displayed matches."
+      ]
+    },
+    {
+      "id": "css-minifier",
+      "name": "CSS Minifier",
+      "category": "Developer",
+      "description": "Strip comments and whitespace while preserving calc() spacing, custom properties, and modern at-rules.",
+      "url": "https://doneintab.com/developer-tools/css-minifier",
+      "inputFormats": ["CSS"],
+      "outputFormats": ["CSS"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Tokenizer-based minifier; does not perform CSS AST transformations, vendor prefixing, or unused-rule purging."
+      ]
+    },
+    {
+      "id": "json-to-typescript",
+      "name": "JSON to TypeScript",
+      "category": "Developer",
+      "description": "Convert JSON objects and API payloads into typed TypeScript interfaces and type aliases with union inference.",
+      "url": "https://doneintab.com/developer-tools/json-to-typescript",
+      "inputFormats": ["JSON", "TXT"],
+      "outputFormats": ["TypeScript"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Infers types strictly from the supplied JSON sample; optional fields or union variants absent from the sample require manual refinement."
+      ]
+    },
+    {
+      "id": "csv-to-excel",
+      "name": "CSV to Excel",
+      "category": "Data & Spreadsheet",
+      "description": "Convert comma, semicolon, and tab-delimited CSV files to Microsoft Excel (.xlsx) workbooks with guaranteed leading-zero preservation.",
+      "url": "https://doneintab.com/data-tools/csv-to-excel",
+      "inputFormats": ["CSV", "TSV", "TXT"],
+      "outputFormats": ["XLSX"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Outputs .xlsx format only (not legacy .xls).",
+        "Spreadsheet formulas and macros are not executed; formula-like cell prefixes can be escaped for safety."
+      ]
+    },
+    {
+      "id": "excel-to-csv",
+      "name": "Excel to CSV",
+      "category": "Data & Spreadsheet",
+      "description": "Convert Microsoft Excel (.xlsx) spreadsheets to CSV with multi-sheet selection, delimiter customization, and UTF-8 BOM encoding.",
+      "url": "https://doneintab.com/data-tools/excel-to-csv",
+      "inputFormats": ["XLSX"],
+      "outputFormats": ["CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Supports .xlsx workbooks only (not legacy .xls or password-protected workbooks).",
+        "Exports static or cached cell values without recalculating formulas."
+      ]
+    },
+    {
+      "id": "csv-viewer",
+      "name": "CSV Viewer & Cleaner",
+      "category": "Data & Spreadsheet",
+      "description": "View large CSV files with pagination and search. Remove duplicates, strip empty rows, trim whitespace, and download sanitized CSVs.",
+      "url": "https://doneintab.com/data-tools/csv-viewer",
+      "inputFormats": ["CSV", "TSV", "TXT"],
+      "outputFormats": ["CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Very large files are constrained by available browser memory."
+      ]
+    },
+    {
+      "id": "csv-to-json",
+      "name": "CSV to JSON",
+      "category": "Data & Spreadsheet",
+      "description": "Transform CSV records into clean JSON objects or arrays with leading-zero preservation and duplicate header handling.",
+      "url": "https://doneintab.com/data-tools/csv-to-json",
+      "inputFormats": ["CSV", "TSV", "TXT"],
+      "outputFormats": ["JSON"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Preserves numeric strings such as leading-zero identifiers as strings rather than coercing them to JSON numbers."
+      ]
+    },
+    {
+      "id": "json-to-csv",
+      "name": "JSON to CSV",
+      "category": "Data & Spreadsheet",
+      "description": "Convert JSON arrays of objects into tabular CSV files with recursive flattening, column filtering, and formula security.",
+      "url": "https://doneintab.com/data-tools/json-to-csv",
+      "inputFormats": ["JSON", "TXT"],
+      "outputFormats": ["CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Best suited for arrays of objects or flat records; deeply nested arrays are serialized as JSON strings or joined text."
+      ]
+    },
+    {
+      "id": "xml-to-json",
+      "name": "XML to JSON",
+      "category": "Data & Spreadsheet",
+      "description": "Parse and convert XML feeds, SOAP payloads, and documents into JSON with attribute handling and XXE security.",
+      "url": "https://doneintab.com/data-tools/xml-to-json",
+      "inputFormats": ["XML", "TXT"],
+      "outputFormats": ["JSON"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Maximum input size of 15 MB and nesting depth of 50; external entities (XXE) are blocked."
+      ]
+    },
+    {
+      "id": "json-to-excel",
+      "name": "JSON to Excel",
+      "category": "Data & Spreadsheet",
+      "description": "Export JSON data to editable Excel files with nested flattening, formula defense, and leading-zero preservation.",
+      "url": "https://doneintab.com/data-tools/json-to-excel",
+      "inputFormats": ["JSON", "TXT"],
+      "outputFormats": ["XLSX"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Capped at 25 MB JSON input, 100,000 rows, 1,000 columns, nesting depth of 10, and 32,767 characters per cell.",
+        "Outputs .xlsx format only."
+      ]
+    },
+    {
+      "id": "excel-to-json",
+      "name": "Excel to JSON",
+      "category": "Data & Spreadsheet",
+      "description": "Extract workbook data into JSON objects or arrays with multi-sheet support, custom headers, and date formatting.",
+      "url": "https://doneintab.com/data-tools/excel-to-json",
+      "inputFormats": ["XLSX"],
+      "outputFormats": ["JSON"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Supports .xlsx workbooks only (not legacy .xls or password-protected workbooks).",
+        "Capped at 100,000 rows and 1,000 columns; exports cached cell values without formula evaluation."
+      ]
+    },
+    {
+      "id": "yaml-to-json",
+      "name": "YAML to JSON Converter",
+      "category": "Data & Spreadsheet",
+      "description": "Convert YAML configuration manifests into formatted JSON with billion-laughs defense, multi-document parsing, and indentation controls.",
+      "url": "https://doneintab.com/data-tools/yaml-to-json",
+      "inputFormats": ["YAML", "YML"],
+      "outputFormats": ["JSON"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Standard YAML 1.2 Core parser capped at 500,000 characters and 100 alias expansions."
+      ]
+    },
+    {
+      "id": "mortgage-calculator",
+      "name": "Mortgage Calculator",
+      "category": "Finance",
+      "description": "Fixed-rate U.S. mortgage calculator with monthly principal & interest, property taxes, homeowners insurance, PMI, HOA dues, and amortization schedule.",
+      "url": "https://doneintab.com/finance-tools/mortgage-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Models fixed-rate U.S. mortgages for educational estimation only; not financial, tax, or lending advice."
+      ]
+    },
+    {
+      "id": "auto-loan-calculator",
+      "name": "Auto Loan Calculator",
+      "category": "Finance",
+      "description": "Estimate monthly car loan payments, sales tax, dealer fees, down payment, trade-in value, negative equity, and loan offer comparisons.",
+      "url": "https://doneintab.com/finance-tools/auto-loan-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Educational estimates only; actual dealer fees, taxes, and lender APR terms may differ."
+      ]
+    },
+    {
+      "id": "compound-interest-calculator",
+      "name": "Compound Interest Calculator",
+      "category": "Finance",
+      "description": "Simulate portfolio growth, compound interest accumulation, annual deposits, inflation adjustments, and wealth milestones over time.",
+      "url": "https://doneintab.com/finance-tools/compound-interest-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Uses fixed assumed rates of return for educational projection only; does not account for market volatility or taxes."
+      ]
+    },
+    {
+      "id": "mortgage-refinance-calculator",
+      "name": "Mortgage Refinance Calculator",
+      "category": "Finance",
+      "description": "Evaluate whether refinancing is worth it. Calculate monthly payment savings, simple break-even timeline, 5-year equity impact, and lifetime interest.",
+      "url": "https://doneintab.com/finance-tools/mortgage-refinance-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Educational estimates only; closing costs, lender points, and tax effects depend on actual loan terms."
+      ]
+    },
+    {
+      "id": "credit-card-payoff-calculator",
+      "name": "Credit Card Payoff Calculator",
+      "category": "Finance",
+      "description": "Discover how extra payments accelerate debt freedom. Model single card payoffs, minimum payment traps, and multi-card Snowball vs. Avalanche strategies.",
+      "url": "https://doneintab.com/finance-tools/credit-card-payoff-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Assumes no new card charges and fixed APRs during the modeled payoff period; for educational planning only."
+      ]
+    },
+    {
+      "id": "fire-retirement-calculator",
+      "name": "FIRE / Retirement Calculator",
+      "category": "Finance",
+      "description": "Estimate years to financial independence using real inflation-adjusted returns, savings rates, and safe withdrawal rate sensitivity.",
+      "url": "https://doneintab.com/finance-tools/fire-retirement-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Deterministic projection based on assumed returns, inflation, and withdrawal rates; not personalized financial or retirement advice."
+      ]
+    },
+    {
+      "id": "bmi-calculator",
+      "name": "Adult BMI Calculator",
+      "category": "Health & Fitness",
+      "description": "Screen adult weight-to-height status using CDC categories, with U.S. Customary and Metric support.",
+      "url": "https://doneintab.com/health-tools/bmi-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Applies CDC screening categories for adults (ages 20+); not a medical diagnosis and does not directly measure body fat or muscle mass."
+      ]
+    },
+    {
+      "id": "tdee-calculator",
+      "name": "TDEE / Calorie Needs Calculator",
+      "category": "Health & Fitness",
+      "description": "Estimate resting metabolic rate (REE/BMR) and daily maintenance calories with activity levels.",
+      "url": "https://doneintab.com/health-tools/tdee-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Estimates energy expenditure using the Mifflin-St Jeor equation and standard activity multipliers; individual metabolic rates vary and results are not medical advice."
+      ]
+    },
+    {
+      "id": "running-pace-calculator",
+      "name": "Running Pace Calculator",
+      "category": "Health & Fitness",
+      "description": "Pace, time, and distance calculator with 5K, 10K, half-marathon, and marathon splits export.",
+      "url": "https://doneintab.com/health-tools/running-pace-calculator",
+      "inputFormats": ["Numeric inputs"],
+      "outputFormats": ["Interactive calculation", "CSV"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Uses even-split pacing arithmetic; does not model elevation changes, weather, or fatigue."
+      ]
+    },
+    {
+      "id": "text-diff",
+      "name": "Text Diff Checker",
+      "category": "Text",
+      "description": "Compare text changes with Myers diff algorithm, word-level refinement, whitespace ignoring, and downloadable diff reports. 100% client-side.",
+      "url": "https://doneintab.com/text-tools/text-diff",
+      "inputFormats": ["Text", "TXT", "MD", "CSV", "JSON", "DIFF"],
+      "outputFormats": ["Interactive diff", "DIFF"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Capped at 5,000 lines and 500,000 characters per text input."
+      ]
+    },
+    {
+      "id": "word-counter",
+      "name": "Word & Character Counter",
+      "category": "Text",
+      "description": "Live analysis of words, characters, Unicode graphemes, sentences, paragraphs, and reading/speaking time with Intl.Segmenter support.",
+      "url": "https://doneintab.com/text-tools/word-counter",
+      "inputFormats": ["Text", "TXT", "MD", "CSV", "JSON"],
+      "outputFormats": ["Interactive statistics"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Reading and speaking times are approximate words-per-minute estimates."
+      ]
+    },
+    {
+      "id": "case-converter",
+      "name": "Case Converter",
+      "category": "Text",
+      "description": "Transform text casing between UPPERCASE, lowercase, Sentence case, Title Case, camelCase, PascalCase, snake_case, and kebab-case safely in-browser.",
+      "url": "https://doneintab.com/text-tools/case-converter",
+      "inputFormats": ["Text"],
+      "outputFormats": ["Text", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Automated case rules may not preserve specialized brand acronyms or domain-specific capitalization without manual review."
+      ]
+    },
+    {
+      "id": "duplicate-line-remover",
+      "name": "Duplicate Line Remover",
+      "category": "Text",
+      "description": "Fast, stable duplicate line cleaner with case sensitivity, whitespace trimming, and sorting controls. 100% private in-browser.",
+      "url": "https://doneintab.com/text-tools/duplicate-line-remover",
+      "inputFormats": ["Text", "TXT", "CSV", "LOG", "MD", "JSON"],
+      "outputFormats": ["Text", "TXT"],
+      "processing": "client-side",
+      "requiresAccount": false,
+      "pricing": "free",
+      "limitations": [
+        "Capped at 100,000 lines and 1,000,000 characters per input."
+      ]
+    }
+  ]
+}

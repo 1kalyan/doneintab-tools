@@ -1,0 +1,34 @@
+[
+  {
+    "serviceId": "svc-001",
+    "name": "catalog-reader",
+    "environment": "staging",
+    "port": 8080,
+    "healthy": true,
+    "latencyMs": 14
+  },
+  {
+    "serviceId": "svc-002",
+    "name": "report-exporter",
+    "environment": "staging",
+    "port": 8085,
+    "healthy": true,
+    "latencyMs": 32
+  },
+  {
+    "serviceId": "svc-003",
+    "name": "search-indexer",
+    "environment": "sandbox",
+    "port": 9200,
+    "healthy": false,
+    "latencyMs": 210
+  },
+  {
+    "serviceId": "svc-004",
+    "name": "asset-cdn-mirror",
+    "environment": "staging",
+    "port": 443,
+    "healthy": true,
+    "latencyMs": 9
+  }
+]

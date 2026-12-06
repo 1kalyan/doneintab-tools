@@ -1,0 +1,47 @@
+[
+  {
+    "orderId": "SYN-4001",
+    "status": "shipped",
+    "amountUsd": 149.95,
+    "customer": {
+      "id": "CUST-0018",
+      "name": "Maya Lin",
+      "address": {
+        "city": "Portland",
+        "region": "ME",
+        "postal": "04101"
+      }
+    },
+    "tags": ["priority", "hardware"]
+  },
+  {
+    "orderId": "SYN-4002",
+    "status": "pending",
+    "amountUsd": 58.0,
+    "customer": {
+      "id": "CUST-0042",
+      "name": "Tomasz Kowalski",
+      "address": {
+        "city": "Hoboken",
+        "region": "NJ",
+        "postal": "07030"
+      }
+    },
+    "tags": ["standard"]
+  },
+  {
+    "orderId": "SYN-4003",
+    "status": "delivered",
+    "amountUsd": 312.4,
+    "customer": {
+      "id": "CUST-0095",
+      "name": "Nadia Okafor",
+      "address": {
+        "city": "Cambridge",
+        "region": "MA",
+        "postal": "02138"
+      }
+    },
+    "tags": ["priority", "insured"]
+  }
+]

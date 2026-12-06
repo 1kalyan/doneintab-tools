@@ -1,0 +1,6 @@
+invoice_id;city;description;amount_eur;tax_code
+INV-2026-01;München;Cloud Archive Backup;120.00;DE19
+INV-2026-02;Zürich;API Gateway Quota;245.50;CH08
+INV-2026-03;Kraków;Static Asset Bandwidth;89.25;PL23
+INV-2026-04;Malmö;Hardware Security Audit;640.00;SE25
+INV-2026-05;Orléans;Document Indexing Tier;175.80;FR20

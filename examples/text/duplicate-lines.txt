@@ -1,0 +1,12 @@
+alpha-gateway
+beta-worker
+alpha-gateway
+gamma-scheduler
+  beta-worker  
+
+DELTA-CACHE
+delta-cache
+epsilon-queue
+gamma-scheduler
+zeta-metrics
+alpha-gateway
